@@ -8,6 +8,6 @@ After that, `hyprpm update`, `hyprpm enable hy3` on my end
 
 ---
 
-I barely know any c++, don't know enough to really make any meaningful changes. So this really just helps to strap things in together. I run ubutuntu, so even there, `hyprbuntu` is the poison of choice to get any of the extensions to work.
+I barely know any c++, don't know enough to really make any meaningful changes. So this really just helps to strap things in together. I run ubuntu, so even there, `hyprbuntu` is the poison of choice to get any of the extensions to work.
 
 In another page of this wiki, I'll share the simple skill created to routinely fix hy3
